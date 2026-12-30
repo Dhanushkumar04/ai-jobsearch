@@ -1,1 +1,14 @@
-
+{
+  "name": "dhanush-ai-jobsearch",
+  "owner": {
+    "name": "Dhanush Kumar S",
+    "email": "your-email@example.com"
+  },
+  "plugins": [
+    {
+      "name": "ai-jobsearch",
+      "source": "./",
+      "description": "AI job search automation plugin"
+    }
+  ]
+}
